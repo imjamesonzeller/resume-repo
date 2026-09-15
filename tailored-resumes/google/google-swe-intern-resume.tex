@@ -1,0 +1,218 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+\item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+\item\small{
+    {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}
+\item
+  \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textbf{\small #2} \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+\item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textit{\small#1} & \textit{\small #2} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-5pt}
+\item
+  \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & \textbf{\small #2}\\
+  \end{tabular*}\vspace{-20pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{
+\begin{itemize}[leftmargin=0.0in, label={}]}
+    \newcommand{\resumeSubHeadingListEnd}{
+\end{itemize}}
+\newcommand{\resumeItemListStart}{
+\begin{itemize}}
+    \newcommand{\resumeItemListEnd}{
+\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  {\Huge \scshape Jameson Zeller} \\ \vspace{1pt}
+  Round Lake, Illinois \\ \vspace{1pt}
+  \small \raisebox{-0.1\height}\faPhone\ 773-647-7679 ~ \href{mailto:jz@jamesonzeller.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{jz@jamesonzeller.com}} ~
+  \href{https://linkedin.com/in/jameson-zeller/}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/jameson-zeller}}  ~
+  \href{https://github.com/imjamesonzeller}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/imjamesonzeller}}
+  \vspace{-8pt}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{University of Illinois at Urbana-Champaign}{Aug. 2024 -- May 2028}
+{Bachelor of Science in Mathematics \& Computer Science; Minor in Business}{Champaign, Illinois}
+\resumeItemListStart
+\resumeItem{\textbf{3.89 GPA}; Elsie Thomas Fraser Award Winner; Dean's List; Habitat for Humanity}
+\resumeItem{\textbf{Relevant Coursework}: Data Structures, Discrete Structures, Systems Programming, Computer Architecture, Linear Algebra, Algorithms \& Models of Computation}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+% HUDL
+\resumeSubheading
+{Hudl}{May -- August 2026}
+{Engineering Intern}{Lincoln, NE}
+\resumeItemListStart
+\resumeItem{Redesigned the mobile commenting experience on \textbf{Performance Core}, Hudl's coaching platform, shipping @-mentions, permissions, and reactions --- delivered to \textbf{300,000+ teams} across all V3 deployments.}
+\resumeItem{Implemented real-time commenting end-to-end by extending \textbf{GraphQL} schema and resolvers within a distributed \textbf{microservice} architecture, then wiring live subscriptions into the \textbf{React Native (TypeScript)} client.}
+\resumeItem{Engineered state management with \textbf{Redux} and coordinated shared package versions across independently deployed micro-frontends, maintaining system reliability while shipping features safely across cross-team boundaries.}
+\resumeItemListEnd
+
+% FUSION PLANE
+\resumeSubheading
+{Fusion Plane}{April 2026 -- Present}
+{Software Engineer (Part-Time Startup)}{Remote}
+\resumeItemListStart
+\resumeItem{Building a public AI service with a \textbf{C\# .NET} backend and \textbf{React} frontend, supporting multi-tenant role-based access, prompt versioning, and dynamic-input prompt execution through synchronous and \textbf{asynchronous APIs}.}
+\resumeItemListEnd
+
+% ATHXCEL
+\resumeSubheading
+{AthXcel}{May 2025 -- April 2026}
+{Software Engineering Intern}{Remote}
+\resumeItemListStart
+\resumeItem{Architected a multi-stage \textbf{AI/ML} video analysis pipeline (ingestion \(\rightarrow\) frame extraction \(\rightarrow\) tagging \(\rightarrow\) queuing) on \textbf{Azure} that enabled \textbf{LLM}-powered footage analysis before native multimodal video APIs existed.}
+\resumeItem{Designed the distributed pipeline with fault-tolerant queuing to handle concurrent video jobs at scale, coordinating across ingestion, processing, and inference stages to ensure reliable end-to-end delivery.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------LEADERSHIP / EXTRACURRICULAR-----------
+\section{Leadership}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Habitat for Humanity (UIUC Chapter)}{Aug. 2025 -- Present}
+{Education Committee Chair}{Champaign, IL}
+\resumeItemListStart
+\resumeItem{Chair the Education Committee, organizing \textbf{10+ campus-wide events} reaching \textbf{1000+ students} and raising \textbf{\$40,000+} for homelessness awareness and outreach.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{\href{https://github.com/imjamesonzeller/tasklight-v3}{Tasklight}} \emph{(macOS Productivity App)}}{2025}  \resumeItemListStart
+\resumeItem{Built a Spotlight-style task capture app in \textbf{Go} and \textbf{React} (Wails), leveraging \textbf{OpenAI}-powered NLP for natural language task parsing and automatic routing to Notion.}
+\resumeItem{Developed a companion \textbf{Spring Boot} proxy service to manage OpenAI API access --- supporting both user-supplied keys and a quota-limited shared key, with Notion OAuth and Apple Keychain token storage.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{\href{https://github.com/imjamesonzeller/api}{Self-Hosted APIs}} \emph{(Spring Boot \& Flask Services)}}{2025}
+\resumeItemListStart
+\resumeItem{Developed and deployed a suite of automation and productivity APIs in \textbf{Kotlin (Spring Boot)} and \textbf{Python (Flask)}, containerized with \textbf{Docker} and exposed via \textbf{Cloudflare Tunnels} on a self-hosted \textbf{Linux} server.}
+\resumeItem{Wrote automation scripts and service integrations to handle routine tasks across personal and hobby projects, reducing manual overhead and enabling event-driven workflows.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{
+    \item{
+        \textbf{Languages}{: Python, Go, C++, Java/Kotlin, C\#, TypeScript, SQL} \\
+        \textbf{Frameworks \& Libraries}{: React, React Native, GraphQL, Spring Boot, .NET, Flask, Wails, JUnit, MockMvc} \\
+        \textbf{Tools \& Platforms}{: Azure, Docker, Linux, Git, OpenAI API, OAuth, Cloudflare, SQL Server, Jira, AI Tools} \\
+    }}
+\end{itemize}
+
+\end{document}

@@ -133,10 +133,11 @@
 \section{Education}
 \resumeSubHeadingListStart
 \resumeSubheading
-{University of Illinois at Urbana-Champaign}{Aug. 2024 -- May 2028}
+{University of Illinois at Urbana-Champaign}{Aug. 2024 -- Dec. 2027}
 {Bachelor of Science in Mathematics \& Computer Science; Minor in Business}{Champaign, Illinois}
 \resumeItemListStart
 \resumeItem{\textbf{3.89 GPA}; Elsie Thomas Fraser Award Winner; Dean's List; Habitat for Humanity}
+\resumeItem{\textbf{Relevant Coursework}: Data Structures \& Algorithms, Cloud Networking, Algorithms, Discrete Structures, Systems Programming, Computer Architecture}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -155,10 +156,9 @@
 {Hudl}{May -- August 2026}
 {Engineering Intern}{Lincoln, NE}
 \resumeItemListStart
-\resumeItem{Redesigned the mobile commenting experience on \textbf{Performance Core}, Hudl's coaching platform, shipping @-mentions, permissions, and reactions.}
-\resumeItem{Implemented real-time commenting end-to-end by adding \textbf{GraphQL subscriptions} --- extending the schema and resolvers in the commenting microservice and wiring live updates into the \textbf{React Native (TypeScript)} client.}
-\resumeItem{Built the feature in \textbf{React Native} with \textbf{TypeScript} and \textbf{Redux} for state management, consuming Hudl's \textbf{GraphQL} API and delivering it to all V3 teams in Performance Core --- \textbf{300,000+ teams} as of March 2026}
-\resumeItem{Worked within Hudl's \textbf{micro-frontend} architecture, coordinating shared package versions and cross-team dependencies to ship features safely across independently deployed MFEs, while utilizing Claude Code to accelerate development, throughput, and velocity.}
+\resumeItem{Owned the full lifecycle of a major mobile feature on \textbf{Performance Core}, Hudl's coaching platform --- from design through production --- shipping @-mentions, permissions, and reactions to \textbf{300,000+ teams} as of March 2026.}
+\resumeItem{Implemented real-time commenting end-to-end: extended \textbf{GraphQL} schema and resolvers in a distributed \textbf{microservice} to add subscriptions, then wired live updates into the \textbf{React Native (TypeScript)} client with \textbf{Redux} state management.}
+\resumeItem{Leveraged \textbf{agentic AI} tools (Claude Code with \textbf{MCP} integrations) to accelerate development across Hudl's \textbf{micro-frontend} architecture, coordinating shared packages and cross-team dependencies across independently deployed MFEs.}
 \resumeItemListEnd
 
 % FUSION PLANE
@@ -166,7 +166,7 @@
 {Fusion Plane}{April 2026 -- Present}
 {Software Engineer (Part-Time Startup)}{Remote}
 \resumeItemListStart
-\resumeItem{Building \textbf{Fusion Plane}, a public AI service with a \textbf{C\# .NET} backend and \textbf{React} frontend, supporting multi-tenant role-based access, prompt versioning, and dynamic-input prompt execution through both synchronous and asynchronous APIs.}
+\resumeItem{Building \textbf{Fusion Plane}, a public AI service with a \textbf{C\# .NET} backend and \textbf{React} frontend, supporting multi-tenant role-based access, prompt versioning, and dynamic-input prompt execution via sync and async APIs.}
 \resumeItemListEnd
 
 % ATHXCEL
@@ -174,7 +174,7 @@
 {AthXcel}{May 2025 -- April 2026}
 {Software Engineering Intern}{Remote}
 \resumeItemListStart
-\resumeItem{Architected a multi-stage video analysis pipeline (ingestion \(\rightarrow\) frame extraction \(\rightarrow\) tagging \(\rightarrow\) queuing) on \textbf{Azure} that let LLMs analyze footage before native multimodal video APIs existed.}
+\resumeItem{Architected a multi-stage \textbf{AI/ML} video analysis pipeline (ingestion \(\rightarrow\) frame extraction \(\rightarrow\) tagging \(\rightarrow\) queuing) on \textbf{Azure} that enabled \textbf{LLM}-powered footage analysis before native multimodal video APIs existed.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -186,7 +186,7 @@
 {Habitat for Humanity (UIUC Chapter)}{Aug. 2025 -- Present}
 {Education Committee Chair}{Champaign, IL}
 \resumeItemListStart
-\resumeItem{Chair the Education Committee, organizing \textbf{10+ campus-wide events} a year, reaching \textbf{1000+ students} and raising \textbf{\$40,000+} in order to sponsor a house every year.}
+\resumeItem{Chair the Education Committee, organizing \textbf{10+ campus-wide events} a year, reaching \textbf{1000+ students} and raising \textbf{\$40,000+} for homelessness awareness and outreach.}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -196,9 +196,8 @@
 
 \resumeProjectHeading
 {\textbf{\href{https://github.com/imjamesonzeller/tasklight-v3}{Tasklight}} \emph{(macOS Productivity App)}}{2025}  \resumeItemListStart
-\resumeItem{Developed a Spotlight-style task capture app using \textbf{Go} and \textbf{React} (Wails) to instantly log tasks to Notion.}
-\resumeItem{Built a companion API service in \textbf{Spring Boot} that proxies requests to \textbf{OpenAI}, letting users either supply their own API key or use a quota-limited shared key managed by me.}
-\resumeItem{Integrated Notion OAuth, Apple Keychain token storage, global keyboard shortcuts, and \textbf{OpenAI}-powered NLP.}
+\resumeItem{Built a Spotlight-style task capture app in \textbf{Go} and \textbf{React} (Wails) with \textbf{OpenAI}-powered NLP for natural language task parsing, Notion OAuth, global shortcuts, and Apple Keychain token storage.}
+\resumeItem{Developed a companion \textbf{Spring Boot} proxy service applying common \textbf{system design patterns} (API gateway, quota management, key abstraction) to support both user-supplied and quota-limited shared OpenAI keys.}
 \resumeItemListEnd
 
 \resumeProjectHeading
@@ -215,9 +214,10 @@
 \begin{itemize}[leftmargin=0.15in, label={}]
     \small{
     \item{
-        \textbf{Languages}{: TypeScript, Java/Kotlin, C\#, Python, C++, Go, SQL} \\
-        \textbf{Frameworks \& Libraries}{: React, React Native, GraphQL, Spring Boot, .NET, Flask, Wails, JUnit, MockMvc} \\
-        \textbf{Tools \& Platforms}{: Claude Code, AI Tools, Azure, Docker, SQL Server, Git, Cloudflare, OpenAI API, OAuth, Jira} \\
+        \textbf{Languages}{: TypeScript, Java/Kotlin, C\#, Python, Go, C++, C, SQL} \\
+        \textbf{Frontend}{: React, React Native, Redux, Wails} \\
+        \textbf{Backend \& Infrastructure}{: Spring Boot, .NET, GraphQL, Flask, REST, OAuth, Azure, Docker, SQL Server, Linux/UNIX} \\
+        \textbf{AI \& Tooling}{: OpenAI API, LLM pipelines, Claude Code, MCP, Git, Jira} \\
     }}
 \end{itemize}
 

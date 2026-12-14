@@ -161,7 +161,7 @@
 \resumeItemListStart
 \resumeItem{Shipped @-mentions, permissions, and reactions in \textbf{React Native} to \textbf{300,000+ teams} on Performance Core, expanding mobile commenting as Hudl worked to move coaches onto its newer platform}
 \resumeItem{Built 2 \textbf{GraphQL} subscriptions and React Native integration for live comments without refreshing, centralizing permission checks and caching lookups to limit database load}
-\resumeItem{Extracted comment permission logic into a package shared by React and React Native, and updated GraphQL operations so mobile users could see who had access to comments}
+\resumeItem{Extracted comment permission logic into a package shared by React and React Native, consolidating 10+ functions, and 25+ types}
 \resumeItem{Fixed 10+ bugs and reviewed squad members' code while learning React and React Native with no prior frontend experience, using Claude Code and OpenSpec to plan changes}
 \resumeItemListEnd
 
@@ -171,7 +171,7 @@
 {Software Engineering Intern}{Remote}
 \resumeItemListStart
 \resumeItem{Designed an Azure pipeline (frame extraction, tagging, queuing) giving \textbf{100+ users} AI insights on athletic videos}
-\resumeItem{Built a pre-release AI chat assistant with C\# .NET, React (TypeScript), and SQL Server to help users navigate the app and ask about assessments and training plans}
+\resumeItem{Built a pre-release AI chat assistant with C\# .NET, React (TypeScript), and SQL Server to help users navigate the app and ask personalized questions}
 \resumeItem{Built a tool-calling framework with about 12 tools, connecting app functions to an AI gateway that replaced direct LLM calls and later became Fusion Plane}
 \resumeItem{Rewrote prompts to cut OpenAI token usage by \textbf{25\%+} compared with the previous implementation, reducing API costs}
 \resumeItemListEnd
@@ -188,18 +188,24 @@
 \resumeItem{Developed a companion Spring Boot proxy service applying common system design patterns (API gateway, quota management, key abstraction) to support both user-supplied and quota-limited shared OpenAI keys}
 \resumeItemListEnd
 
+\resumeProjectHeading
+{\textbf{\href{https://github.com/imjamesonzeller/uiucnoteshare}{UIUC Note Share}}}{2025}  \resumeItemListStart
+\resumeItem{Built a REST backend for sharing class notes, with Microsoft OAuth, JWT authentication, and direct PDF uploads to Cloudflare R2 through presigned URLs}
+\resumeItem{Screened uploads for viruses (ClamAV), explicit images (AWS Rekognition), and blocked words, quarantining failures, and added Redis-backed rate limiting}
+\resumeItemListEnd
+
 \resumeSubHeadingListEnd
 
-%-----------LEADERSHIP / EXTRACURRICULAR-----------
-\section{Leadership}
-\resumeSubHeadingListStart
-\resumeSubheading
-{Habitat for Humanity (UIUC Chapter)}{Aug. 2025 -- Present}
-{Education Committee Chair}{Champaign, IL}
-\resumeItemListStart
-\resumeItem{Chair the Education Committee, organizing 10+ campus-wide events a year, reaching 1000+ students and raising \textbf{\$40,000+} for homelessness awareness and outreach}
-\resumeItemListEnd
-\resumeSubHeadingListEnd
+% %-----------LEADERSHIP / EXTRACURRICULAR-----------
+% \section{Leadership}
+% \resumeSubHeadingListStart
+% \resumeSubheading
+% {Habitat for Humanity (UIUC Chapter)}{Aug. 2025 -- Present}
+% {Education Committee Chair}{Champaign, IL}
+% \resumeItemListStart
+% \resumeItem{Chair the Education Committee, organizing 10+ campus-wide events a year, reaching 1000+ students and raising \textbf{\$40,000+} for homelessness awareness and outreach}
+% \resumeItemListEnd
+% \resumeSubHeadingListEnd
 
 %-----------TECHNICAL SKILLS-----------
 \section{Technical Skills}

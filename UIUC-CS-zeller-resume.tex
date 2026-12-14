@@ -150,8 +150,8 @@
 {Fusion Plane}{Aug. 2026 -- Dec. 2026}
 {Software Engineer (Part-Time)}{Remote}
 \resumeItemListStart
-\resumeItem{Built an AI gateway in \textbf{C\# .NET} that gives applications one API for LLM providers, including OpenAI, Anthropic, and self-hosted models.}
-\resumeItem{Built its prompt management system with versioning, dynamic inputs, and role-based organization access controls, letting teams manage prompts separately from application code.}
+\resumeItem{Designed a provider-agnostic LLM gateway in C\# .NET with a unified request/response schema across OpenAI, Anthropic, and self-hosted models, \textbf{supporting 5 providers} behind one API, with retry logic}
+\resumeItem{Built prompt versioning with dynamic variable injection and role-based access controls per organization, decoupling prompt changes from application deploys}
 \resumeItemListEnd
 
 % HUDL
@@ -159,10 +159,10 @@
 {Hudl}{May -- Aug. 2026}
 {Software Engineering Intern}{Lincoln, NE}
 \resumeItemListStart
-\resumeItem{Shipped @-mentions, permissions, and reactions in \textbf{React Native} to \textbf{300,000+ teams} on Performance Core, expanding mobile commenting as Hudl worked to move coaches onto its newer platform}
-\resumeItem{Built 2 \textbf{GraphQL} subscriptions and React Native integration for live comments without refreshing, centralizing permission checks and caching lookups to limit database load}
-\resumeItem{Extracted comment permission logic into a package shared by React and React Native, consolidating 10+ functions, and 25+ types}
-\resumeItem{Fixed 10+ bugs and reviewed squad members' code while learning React and React Native with no prior frontend experience, using Claude Code and OpenSpec to plan changes}
+\resumeItem{Shipped @-mentions, reactions, and comment permissions in React Native to \textbf{300,000+ teams} on Performance Core through a feature-flagged progressive rollout, supporting Hudl's migration of coaches to its newer platform}
+\resumeItem{Built a \textbf{GraphQL subscription} that took mobile comments from updating only after an app refresh to live, real-time updates, enabling live-commenting for in-game sideline use on Performance Core}
+\resumeItem{Extracted comment logic duplicated across React and React Native into a shared package  (10+ functions, 25+ types)}
+\resumeItem{Merged \textbf{25+ PRs}, including \textbf{5+ bug fixes}, and reviewed squad code after starting with no frontend experience, using Claude Code and OpenSpec for spec-driven planning}
 \resumeItemListEnd
 
 % ATHXCEL
@@ -170,10 +170,10 @@
 {AthXcel}{May 2025 -- May 2026}
 {Software Engineering Intern}{Remote}
 \resumeItemListStart
-\resumeItem{Designed an Azure pipeline (frame extraction, tagging, queuing) giving \textbf{100+ users} AI insights on athletic videos}
-\resumeItem{Built a pre-release AI chat assistant with C\# .NET, React (TypeScript), and SQL Server to help users navigate the app and ask personalized questions}
-\resumeItem{Built a tool-calling framework with about 12 tools, connecting app functions to an AI gateway that replaced direct LLM calls and later became Fusion Plane}
-\resumeItem{Rewrote prompts to cut OpenAI token usage by \textbf{25\%+} compared with the previous implementation, reducing API costs}
+\resumeItem{Designed a queue-based Azure pipeline (frame extraction, AI tagging) that delivers AI insights on athletic videos}
+\resumeItem{Built a pre-release AI chat assistant (C\# .NET, React/TypeScript, SQL Server) that answers personalized questions using athlete stats and guides users through the app}
+\resumeItem{Designed a tool-calling framework exposing 12 app functions to the LLM, routed through an AI gateway that replaced direct LLM calls and became the foundation for Fusion Plane}
+\resumeItem{Cut OpenAI token usage by \textbf{25\%} by restructuring prompts and trimming context, lowering API costs}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -184,14 +184,14 @@
 
 \resumeProjectHeading
 {\textbf{\href{https://github.com/imjamesonzeller/tasklight-v3}{Tasklight}} \emph{(macOS Productivity App)}}{2025}  \resumeItemListStart
-\resumeItem{Built a Spotlight-style task capture app in Go and React (Wails) with OpenAI-powered NLP for natural language task parsing, Notion OAuth, global shortcuts, and Apple Keychain token storage}
-\resumeItem{Developed a companion Spring Boot proxy service applying common system design patterns (API gateway, quota management, key abstraction) to support both user-supplied and quota-limited shared OpenAI keys}
+\resumeItem{Built a Spotlight-style task capture app in Go and React (Wails) that turn natural-language input into structured Notion tasks via OpenAI, with global shortcuts, Notion OAuth, and Keychain token storage}
+\resumeItem{Built a Sprint Boot proxy with per-user quotas and key abstraction, so users can bring their own OpenAI key or use a rate-limited shared key without exposing secrets client-side}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {\textbf{\href{https://github.com/imjamesonzeller/uiucnoteshare}{UIUC Note Share}}}{2025}  \resumeItemListStart
 \resumeItem{Built a REST backend for sharing class notes, with Microsoft OAuth, JWT authentication, and direct PDF uploads to Cloudflare R2 through presigned URLs}
-\resumeItem{Screened uploads for viruses (ClamAV), explicit images (AWS Rekognition), and blocked words, quarantining failures, and added Redis-backed rate limiting}
+\resumeItem{Archicted an upload moderation pipeline that screens for malware (ClamAV), explicit images (AWS Rekognition), and blocked terms and quarantines failures, plus Redis-backed rate limiting}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
